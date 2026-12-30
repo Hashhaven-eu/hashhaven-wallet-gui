@@ -85,7 +85,7 @@ Keep the backup password offline. A lost password cannot be recovered.
 
 ```bash
 pip install -r requirements-dev.txt
-pytest -q
+python -m pytest -q
 ```
 
 Covered: address validation, amount/fee math, encrypted backup roundtrip.
